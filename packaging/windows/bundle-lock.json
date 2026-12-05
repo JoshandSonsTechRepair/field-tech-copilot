@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "llamaCpp": {
+    "tag": "b10724",
+    "asset": "llama-b10724-bin-win-cpu-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b10724/llama-b10724-bin-win-cpu-x64.zip",
+    "sha256": "287b320f2b217809e24e0a7459a25e627b8785223080667d9ecf575253ef0762",
+    "size": 18155275,
+    "licenseUrl": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b10724/LICENSE"
+  },
+  "model": {
+    "name": "Qwen3-1.7B-Q8_0.gguf",
+    "repository": "Qwen/Qwen3-1.7B-GGUF",
+    "commit": "90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+    "url": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/90862c4b9d2787eaed51d12237eafdfe7c5f6077/Qwen3-1.7B-Q8_0.gguf",
+    "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+    "size": 1834426016,
+    "licenseUrl": "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/90862c4b9d2787eaed51d12237eafdfe7c5f6077/LICENSE"
+  },
+  "visualCppRuntime": {
+    "deployment": "app-local",
+    "architecture": "x64",
+    "minimumVersion": "14.44.35211.0",
+    "source": "Visual Studio MSVC redistributable directory",
+    "licenseTermsUrl": "https://visualstudio.microsoft.com/license-terms/"
+  }
+}
